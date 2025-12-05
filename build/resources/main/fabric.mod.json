@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "barrier_cords_checker",
+  "version": "0.18.1+mc1.21.8",
+  "name": "barrier_cords_checker",
+  "description": "The mod shows the barrier coordinates in the debug menu.",
+  "authors": [
+    "AnTyBuPyC",
+    "wiihxhx"
+  ],
+  "contact": {},
+  "license": "All-Rights-Reserved (Attribution Required)",
+  "icon": "assets/barrier_cords_checker/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.CaffeimMC.barrier_cords_checker.client.Barrier_cords_checkerDataGenerator"
+    ],
+    "client": [
+      "org.CaffeimMC.barrier_cords_checker.client.Barrier_cords_checkerClient"
+    ],
+    "main": [
+      "org.CaffeimMC.barrier_cords_checker.Barrier_cords_checker"
+    ]
+  },
+  "mixins": [
+    "barrier_cords_checker.mixins.json",
+    {
+      "config": "barrier_cords_checker.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "fabric": "*",
+    "minecraft": "1.21.8"
+  }
+}

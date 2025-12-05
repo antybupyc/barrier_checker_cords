@@ -1,0 +1,11 @@
+{
+  "barrier_change": {
+    "sounds": [
+      {
+        "name": "barriersound",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  }
+}
